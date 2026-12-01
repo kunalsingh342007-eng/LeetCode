@@ -209,6 +209,7 @@ This repository is licensed under the MIT License.
 | [0523-continuous-subarray-sum](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0523-continuous-subarray-sum) |
 | [0728-self-dividing-numbers](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0728-self-dividing-numbers) |
 | [1037-valid-boomerang](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1037-valid-boomerang) |
+| [1201-ugly-number-iii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1492-the-kth-factor-of-n](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1492-the-kth-factor-of-n) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
@@ -327,6 +328,7 @@ This repository is licensed under the MIT License.
 | [0704-binary-search](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0888-fair-candy-swap](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0888-fair-candy-swap) |
+| [1201-ugly-number-iii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 ## Prefix Sum
 |  |
@@ -385,6 +387,7 @@ This repository is licensed under the MIT License.
 |  |
 | ------- |
 | [0258-add-digits](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0258-add-digits) |
+| [1201-ugly-number-iii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1492-the-kth-factor-of-n](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1492-the-kth-factor-of-n) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Bit Manipulation
@@ -517,4 +520,24 @@ This repository is licensed under the MIT License.
 |  |
 | ------- |
 | [1757-recyclable-and-low-fat-products](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1757-recyclable-and-low-fat-products) |
+## Combinatorics
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
