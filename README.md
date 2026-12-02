@@ -133,6 +133,7 @@ This repository is licensed under the MIT License.
 | [1037-valid-boomerang](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1037-valid-boomerang) |
 | [1051-height-checker](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1051-height-checker) |
 | [1089-duplicate-zeros](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1089-duplicate-zeros) |
+| [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1313-decompress-run-length-encoded-list](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1313-decompress-run-length-encoded-list) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -238,6 +239,7 @@ This repository is licensed under the MIT License.
 | [0804-unique-morse-code-words](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0804-unique-morse-code-words) |
 | [0888-fair-candy-swap](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0888-fair-candy-swap) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0974-subarray-sums-divisible-by-k) |
+| [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1748-sum-of-unique-elements) |
@@ -269,6 +271,7 @@ This repository is licensed under the MIT License.
 | [0925-long-pressed-name](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0925-long-pressed-name) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1108-defanging-an-ip-address) |
+| [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1678-goal-parser-interpretation](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1678-goal-parser-interpretation) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -291,6 +294,7 @@ This repository is licensed under the MIT License.
 | [0905-sort-array-by-parity](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1051-height-checker](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1051-height-checker) |
+| [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3024-type-of-triangle](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3024-type-of-triangle) |
@@ -299,6 +303,7 @@ This repository is licensed under the MIT License.
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Linked List
 |  |
 | ------- |
@@ -504,10 +509,12 @@ This repository is licensed under the MIT License.
 | ------- |
 | [0112-path-sum](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0112-path-sum) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
+| [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0112-path-sum) |
+| [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 ## Binary Tree
 |  |
 | ------- |
