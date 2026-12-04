@@ -187,6 +187,7 @@ This repository is licensed under the MIT License.
 | [1089-duplicate-zeros](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1089-duplicate-zeros) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Math
 |  |
 | ------- |
@@ -276,6 +277,7 @@ This repository is licensed under the MIT License.
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3884-first-matching-character-from-both-ends](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
