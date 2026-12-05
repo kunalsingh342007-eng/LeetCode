@@ -277,6 +277,7 @@ This repository is licensed under the MIT License.
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
@@ -365,6 +366,7 @@ This repository is licensed under the MIT License.
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Sliding Window
 |  |
 | ------- |
@@ -468,6 +470,7 @@ This repository is licensed under the MIT License.
 | [0590-n-ary-tree-postorder-traversal](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
 | [0682-baseball-game](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0682-baseball-game) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Bubble Sort
 |  |
 | ------- |
