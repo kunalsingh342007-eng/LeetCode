@@ -276,6 +276,7 @@ This repository is licensed under the MIT License.
 | [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1678-goal-parser-interpretation](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1678-goal-parser-interpretation) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1880-check-if-word-equals-summation-of-two-words) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
@@ -393,6 +394,7 @@ This repository is licensed under the MIT License.
 | [0561-array-partition](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0561-array-partition) |
 | [0680-valid-palindrome-ii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0860-lemonade-change](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0860-lemonade-change) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Number Theory
 |  |
 | ------- |
@@ -451,6 +453,7 @@ This repository is licensed under the MIT License.
 | [0338-counting-bits](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0338-counting-bits) |
 | [0392-is-subsequence](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0509-fibonacci-number) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 ## Prime Factorization
 |  |
 | ------- |
