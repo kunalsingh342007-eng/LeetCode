@@ -103,6 +103,7 @@ This repository is licensed under the MIT License.
 | [0074-search-a-2d-matrix](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0088-merge-sorted-array) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0128-longest-consecutive-sequence](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0136-single-number) |
 | [0219-contains-duplicate-ii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0219-contains-duplicate-ii) |
@@ -466,6 +467,7 @@ This repository is licensed under the MIT License.
 ## Divide and Conquer
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0191-number-of-1-bits](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 ## Stack
@@ -513,6 +515,7 @@ This repository is licensed under the MIT License.
 ## Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0112-path-sum) |
 | [0590-n-ary-tree-postorder-traversal](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0590-n-ary-tree-postorder-traversal) |
 ## Depth-First Search
@@ -532,6 +535,7 @@ This repository is licensed under the MIT License.
 ## Binary Tree
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0112-path-sum) |
 ## Enumeration
 |  |
@@ -586,4 +590,8 @@ This repository is licensed under the MIT License.
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2097-valid-arrangement-of-pairs) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 <!---LeetCode Topics End-->
