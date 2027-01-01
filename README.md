@@ -201,6 +201,7 @@ This repository is licensed under the MIT License.
 | [0050-powx-n](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0069-sqrtx) |
+| [0089-gray-code](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0089-gray-code) |
 | [0168-excel-sheet-column-title](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0168-excel-sheet-column-title) |
 | [0202-happy-number](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0202-happy-number) |
 | [0231-power-of-two](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0231-power-of-two) |
@@ -410,6 +411,7 @@ This repository is licensed under the MIT License.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0089-gray-code) |
 | [0136-single-number](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0136-single-number) |
 | [0191-number-of-1-bits](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0231-power-of-two) |
@@ -501,6 +503,7 @@ This repository is licensed under the MIT License.
 |  |
 | ------- |
 | [0078-subsets](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/0089-gray-code) |
 ## Matrix
 |  |
 | ------- |
