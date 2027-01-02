@@ -250,6 +250,7 @@ This repository is licensed under the MIT License.
 | [1346-check-if-n-and-its-double-exist](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1748-sum-of-unique-elements](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1748-sum-of-unique-elements) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3159-find-occurrences-of-an-element-in-an-array](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/3159-find-occurrences-of-an-element-in-an-array) |
 ## String
 |  |
@@ -280,6 +281,7 @@ This repository is licensed under the MIT License.
 | [1108-defanging-an-ip-address](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1108-defanging-an-ip-address) |
 | [1202-smallest-string-with-swaps](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1202-smallest-string-with-swaps) |
 | [1678-goal-parser-interpretation](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1678-goal-parser-interpretation) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1880-check-if-word-equals-summation-of-two-words](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/1880-check-if-word-equals-summation-of-two-words) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kunalsingh342007-eng/LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
